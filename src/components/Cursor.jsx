@@ -1,52 +1,46 @@
 import { useEffect, useRef } from 'react'
+import './Cursor.css'
 
 export default function Cursor() {
   const dotRef = useRef(null)
   const ringRef = useRef(null)
-  const pos = useRef({ mx: 0, my: 0, rx: 0, ry: 0 })
-  const rafRef = useRef(null)
+  const pointer = useRef({ x: -100, y: -100, ringX: -100, ringY: -100 })
 
   useEffect(() => {
-    const onMove = (e) => {
-      pos.current.mx = e.clientX
-      pos.current.my = e.clientY
-      if (dotRef.current) {
-        dotRef.current.style.left = e.clientX + 'px'
-        dotRef.current.style.top = e.clientY + 'px'
-      }
+    const finePointer = window.matchMedia('(pointer: fine)')
+    if (!finePointer.matches) return undefined
+    const onMove = event => {
+      pointer.current.x = event.clientX
+      pointer.current.y = event.clientY
+      document.body.classList.add('cursor-ready')
+      if (dotRef.current) dotRef.current.style.transform = `translate(${event.clientX}px, ${event.clientY}px)`
     }
-    const loop = () => {
-      const p = pos.current
-      p.rx += (p.mx - p.rx) * 0.11
-      p.ry += (p.my - p.ry) * 0.11
-      if (ringRef.current) {
-        ringRef.current.style.left = p.rx + 'px'
-        ringRef.current.style.top = p.ry + 'px'
-      }
-      rafRef.current = requestAnimationFrame(loop)
+    const onOver = event => {
+      if (event.target.closest('a,button,input,textarea,[role="button"]')) document.body.classList.add('cursor-hover')
     }
-    const addHover = () => {
-      document.querySelectorAll('a,button,.card,.skill-pill,.stack-item,.ach-item,.proj-card,.social-icon,img').forEach(el => {
-        el.addEventListener('mouseenter', () => document.body.classList.add('hovering'))
-        el.addEventListener('mouseleave', () => document.body.classList.remove('hovering'))
-      })
+    const onOut = event => {
+      if (event.target.closest('a,button,input,textarea,[role="button"]')) document.body.classList.remove('cursor-hover')
     }
-    document.addEventListener('mousemove', onMove)
-    rafRef.current = requestAnimationFrame(loop)
-    const observer = new MutationObserver(addHover)
-    observer.observe(document.body, { childList: true, subtree: true })
-    addHover()
+    let frame
+    const follow = () => {
+      const p = pointer.current
+      p.ringX += (p.x - p.ringX) * .13
+      p.ringY += (p.y - p.ringY) * .13
+      if (ringRef.current) ringRef.current.style.transform = `translate(${p.ringX}px, ${p.ringY}px)`
+      frame = requestAnimationFrame(follow)
+    }
+    window.addEventListener('pointermove', onMove, { passive: true })
+    document.addEventListener('pointerover', onOver)
+    document.addEventListener('pointerout', onOut)
+    frame = requestAnimationFrame(follow)
     return () => {
-      document.removeEventListener('mousemove', onMove)
-      cancelAnimationFrame(rafRef.current)
-      observer.disconnect()
+      window.removeEventListener('pointermove', onMove)
+      document.removeEventListener('pointerover', onOver)
+      document.removeEventListener('pointerout', onOut)
+      cancelAnimationFrame(frame)
+      document.body.classList.remove('cursor-ready', 'cursor-hover')
     }
   }, [])
 
-  return (
-    <>
-      <div className="cursor-dot" ref={dotRef} />
-      <div className="cursor-ring" ref={ringRef} />
-    </>
-  )
+  return <><span className="cursor-dot" ref={dotRef} aria-hidden="true"/><span className="cursor-ring" ref={ringRef} aria-hidden="true"/></>
 }
