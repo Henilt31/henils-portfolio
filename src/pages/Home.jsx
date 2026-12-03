@@ -1,3 +1,6 @@
+import AboutSection from '../components/AboutSection.jsx'
+import Footer from '../components/Footer.jsx'
+import SelectedWork from '../components/SelectedWork.jsx'
 import './Home.css'
 
 export default function Home({ setPage }) {
@@ -14,12 +17,13 @@ export default function Home({ setPage }) {
           </div>
         </div>
         <div className="hero-aside" aria-label="A note from Henil">
-          <span className="hero-aside-mark">“</span>
-          <p>Curiosity is a good reason to open a code editor.</p>
-          <span className="hero-aside-caption">A small personal principle</span>
+          <span className="hero-aside-mark">“</span><p>Curiosity is a good reason to open a code editor.</p><span className="hero-aside-caption">A small personal principle</span>
         </div>
         <div className="hero-bottomline"><span>Currently building with AI</span><span>Scroll to explore <b>↓</b></span></div>
       </section>
+      <SelectedWork setPage={setPage}/>
+      <AboutSection setPage={setPage}/>
+      <Footer/>
     </div>
   )
 }
