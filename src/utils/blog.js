@@ -1,4 +1,4 @@
-const postModules = import.meta.glob('/content/blog/*.md', { as: 'raw', eager: true })
+const postModules = import.meta.glob('/content/blog/*.md', { query: '?raw', import: 'default', eager: true })
 
 const parseFrontmatter = (source) => {
   if (!source.startsWith('---')) return [{}, source]
@@ -81,3 +81,4 @@ export function getRelatedPosts(currentSlug, tags = []) {
 export function getAllTags() {
   return Array.from(new Set(posts.flatMap((post) => post.tags))).sort()
 }
+
