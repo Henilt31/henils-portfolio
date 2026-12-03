@@ -1,5 +1,6 @@
 import AboutSection from '../components/AboutSection.jsx'
 import Footer from '../components/Footer.jsx'
+import Journey from '../components/Journey.jsx'
 import SelectedWork from '../components/SelectedWork.jsx'
 import './Home.css'
 
@@ -23,7 +24,10 @@ export default function Home({ setPage }) {
       </section>
       <SelectedWork setPage={setPage}/>
       <AboutSection setPage={setPage}/>
+      <Journey/>
       <Footer/>
     </div>
   )
 }
+
+
