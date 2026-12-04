@@ -3,11 +3,12 @@ import useReveal from '../components/useReveal.js'
 import './Skills.css'
 
 const groups = [
-  { label: 'Languages', items: ['TypeScript', 'JavaScript', 'Python', 'C#', 'Solidity'] },
-  { label: 'Product engineering', items: ['React', 'Next.js', 'Node.js', 'Hono', 'FastAPI', '.NET / WPF', 'Tauri', 'Electron'] },
-  { label: 'Data & infrastructure', items: ['PostgreSQL', 'Prisma', 'SQLite', 'Supabase', 'Docker', 'Git'] },
-  { label: 'AI & systems', items: ['LLMs', 'AI agents', 'Local AI / Ollama', 'Multi-provider routing', 'Automation', 'Win32 / UI Automation'] },
-  { label: 'Web3', items: ['EVM / Ethereum', 'ethers.js', 'Sui / Move', 'Arweave / AO'] },
+  { label: 'Languages', items: ['TypeScript', 'JavaScript', 'Python', 'C#', 'Solidity', 'Dart'] },
+  { label: 'Frameworks & interfaces', items: ['React', 'Next.js', 'Node.js', 'Express.js', 'Hono', 'FastAPI', 'Tailwind CSS', '.NET', 'WPF', 'Electron', 'Tauri', 'Plasmo'] },
+  { label: 'Backend & data', items: ['PostgreSQL', 'Prisma ORM', 'SQLite', 'Supabase', 'REST APIs', 'WebSockets', 'Docker', 'Docker Compose'] },
+  { label: 'AI & automation', items: ['Large Language Models (LLMs)', 'AI Agents', 'Multi-provider LLM Integration', 'Local AI', 'Ollama', 'AI Assistant Development', 'AI Workflow Automation', 'Desktop Automation', 'Browser Automation', 'Win32 API', 'Windows UI Automation', 'Voice Interfaces'] },
+  { label: 'Web3 & blockchain', items: ['Blockchain Development', 'Web3', 'EVM', 'Ethereum', 'Solidity Smart Contracts', 'ethers.js', 'Sui Blockchain', 'Move', 'Arweave', 'AO Protocol', 'Decentralized Applications (dApps)', 'Decentralized Storage', 'Wallet Integration'] },
+  { label: 'Tools & practice', items: ['Git', 'GitHub', 'Linux', 'Windows Development', 'API Integration', 'Postman', 'npm', 'pnpm', 'CLI Development', 'Debugging', 'System Integration', 'Local-first Architecture'] },
 ]
 
 export default function Skills() {

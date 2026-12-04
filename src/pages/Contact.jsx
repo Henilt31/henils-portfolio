@@ -42,7 +42,7 @@ export default function Contact() {
           <h1>Have something<br/>interesting in<br/><em>mind?</em></h1>
           <p>I’m open to thoughtful collaborations, internships, and conversations about AI systems and software.</p>
           <a className="contact-email" href="mailto:henilthakkar31@gmail.com">henilthakkar31@gmail.com <span>↗</span></a>
-          <div className="contact-social-links"><a href="https://github.com/Henilt31" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://linkedin.com/in/henil-thakkar-54bb3227a" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://x.com/Henil_Thakkar31" target="_blank" rel="noreferrer">X ↗</a></div>
+          <div className="contact-social-links"><a href="https://github.com/Henilt31" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://linkedin.com/in/henil-thakkar-54bb3227a" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://henil.lol/" target="_blank" rel="noreferrer">Personal site ↗</a><a href="https://roam-n-ponder.vercel.app/" target="_blank" rel="noreferrer">Roam &amp; Ponder ↗</a><a href="https://x.com/Henil_Thakkar31" target="_blank" rel="noreferrer">X ↗</a></div>
         </div>
         <form className="contact-form" name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" onSubmit={submit}>
           <input type="hidden" name="form-name" value="contact"/><label className="contact-honey">Leave empty<input name="bot-field" value={form.botField} onChange={onChange} tabIndex="-1" autoComplete="off"/></label>
