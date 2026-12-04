@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" fill="#f6f3ee"/>
-  <path d="M1 1h62v62H1z" fill="none" stroke="#ded9d0"/>
-  <text x="8" y="45" fill="#29251f" font-family="Georgia,serif" font-size="35" letter-spacing="-5">HT</text>
-  <circle cx="55" cy="12" r="3" fill="#92997a"/>
-</svg>

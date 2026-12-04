@@ -1,48 +1,41 @@
 # Henil Thakkar — Portfolio
 
 <p align="center">
-  <a href="https://henil.lol/"><img src="https://img.shields.io/badge/Personal%20site-henil.lol-1f766f?style=for-the-badge" alt="Visit Henil's personal site"></a>
-  <a href="https://roam-n-ponder.vercel.app/"><img src="https://img.shields.io/badge/Blog-Roam%20%26%20Ponder-84634c?style=for-the-badge" alt="Visit Roam and Ponder"></a>
+  <a href="https://henillol-work.vercel.app/"><img src="https://img.shields.io/badge/Personal%20site-henillol--work.vercel.app-11766f?style=for-the-badge" alt="Visit Henil's personal site"></a>
+  <a href="https://roam-n-ponder.vercel.app/"><img src="https://img.shields.io/badge/Blog-Roam--n--Ponder-8c367d?style=for-the-badge" alt="Visit Roam-n-Ponder"></a>
   <a href="https://github.com/Henilt31"><img src="https://img.shields.io/badge/GitHub-Henilt31-24292f?style=for-the-badge&logo=github" alt="Henil on GitHub"></a>
-  <a href="https://linkedin.com/in/henil-thakkar-54bb3227a"><img src="https://img.shields.io/badge/LinkedIn-Henil%20Thakkar-0a66c2?style=for-the-badge&logo=linkedin" alt="Henil on LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/henil-thakkar-54bb3227a/"><img src="https://img.shields.io/badge/LinkedIn-Henil%20Thakkar-0a66c2?style=for-the-badge&logo=linkedin" alt="Henil on LinkedIn"></a>
 </p>
 
-This is my personal portfolio for software projects, AI systems work, writing, and what I’m learning. I’m Henil Thakkar, a developer based in Vadodara, India. I care about understanding what happens beneath the interface—from logic and architecture to failures—and building software that works, makes sense, and earns trust.
+I’m Henil Thakkar, a computer science student at Parul University in Vadodara, India. I build AI systems, developer tools, and practical software experiments, and I care about understanding how they work beneath the interface.
 
-The portfolio uses React and Vite, with a responsive editorial design, animated page reveals, custom cursor interactions, project case studies, a skills index, Markdown notes, and a contact form. Project visuals marked **Visual study** are original interface studies, not product screenshots.
+This is the source for my portfolio: a responsive, editorial-style site built with HTML, CSS, and JavaScript. It includes animated project cards, custom cursor interactions, individual project case studies, skills, education, and contact sections. The project visuals are original interface studies based on project materials; they are not screenshots of live products.
 
 ## Visit
 
-- [Personal site — henil.lol](https://henil.lol/)
-- [Roam & Ponder — writing and travel notes](https://roam-n-ponder.vercel.app/)
+- [Portfolio source on GitHub](https://github.com/Henilt31/henils-portfolio)
+- [Personal site](https://henillol-work.vercel.app/)
+- [Roam-n-Ponder](https://roam-n-ponder.vercel.app/)
 - [GitHub profile](https://github.com/Henilt31)
-- [LinkedIn](https://linkedin.com/in/henil-thakkar-54bb3227a)
+- [LinkedIn](https://www.linkedin.com/in/henil-thakkar-54bb3227a/)
 
 ## Run locally
 
-```bash
-npm install
-npm run dev
-```
-
-Create a production build with:
+From this directory, start a simple static server:
 
 ```bash
-npm run build
+python -m http.server 4173
 ```
 
-## Portfolio sections
+Then open [http://localhost:4173](http://localhost:4173). There is no build step or package installation. Google Fonts load remotely; local font fallbacks are defined in the stylesheet.
 
-- Home with selected projects, about, and education journey
-- Work index with project filters and individual case studies
-- Skills grouped by languages, frameworks, backend and data, AI and automation, Web3, and tools
-- Notes powered by Markdown files in `content/blog/`
-- Contact form with a mailto fallback
+## Site files
 
-## Featured projects
+- `index.html` — portfolio sections and project listing
+- `app.js` — project cards, case studies, filters, and interactions
+- `motion.js` — scroll, cursor, and transition effects
+- `styles.css` — responsive layout and visual styling
+- `assets/projects/` — supplied project preview images
+- Individual `.html` files — project case-study pages
 
-Project descriptions and source links are maintained in [`src/data/projects.js`](src/data/projects.js). The portfolio currently highlights Nova, Orbit Intelligence, Friday Core, Cue, Aegisra, and PeerVault. Project status and capabilities are described in their individual case studies; exploratory concepts are identified as such.
-
-## Contact
-
-[henilthakkar31@gmail.com](mailto:henilthakkar31@gmail.com)
+The portfolio links to project repositories owned by [Henilt31](https://github.com/Henilt31). Project descriptions are based on their public project information and are not claims of production readiness.
