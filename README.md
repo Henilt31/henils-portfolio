@@ -1,6 +1,22 @@
 # Henil Thakkar — Portfolio
 
-A React portfolio for my software projects, AI systems work, writing, and current learning path. The visual direction uses warm paper tones, editorial serif typography, compact mono labels, measured transitions, and a responsive cursor treatment.
+<p align="center">
+  <a href="https://henil.lol/"><img src="https://img.shields.io/badge/Personal%20site-henil.lol-1f766f?style=for-the-badge" alt="Visit Henil's personal site"></a>
+  <a href="https://roam-n-ponder.vercel.app/"><img src="https://img.shields.io/badge/Blog-Roam%20%26%20Ponder-84634c?style=for-the-badge" alt="Visit Roam and Ponder"></a>
+  <a href="https://github.com/Henilt31"><img src="https://img.shields.io/badge/GitHub-Henilt31-24292f?style=for-the-badge&logo=github" alt="Henil on GitHub"></a>
+  <a href="https://linkedin.com/in/henil-thakkar-54bb3227a"><img src="https://img.shields.io/badge/LinkedIn-Henil%20Thakkar-0a66c2?style=for-the-badge&logo=linkedin" alt="Henil on LinkedIn"></a>
+</p>
+
+This is my personal portfolio for software projects, AI systems work, writing, and what I’m learning. I’m Henil Thakkar, a developer based in Vadodara, India. I care about understanding what happens beneath the interface—from logic and architecture to failures—and building software that works, makes sense, and earns trust.
+
+The portfolio uses React and Vite, with a responsive editorial design, animated page reveals, custom cursor interactions, project case studies, a skills index, Markdown notes, and a contact form. Project visuals marked **Visual study** are original interface studies, not product screenshots.
+
+## Visit
+
+- [Personal site — henil.lol](https://henil.lol/)
+- [Roam & Ponder — writing and travel notes](https://roam-n-ponder.vercel.app/)
+- [GitHub profile](https://github.com/Henilt31)
+- [LinkedIn](https://linkedin.com/in/henil-thakkar-54bb3227a)
 
 ## Run locally
 
@@ -15,16 +31,18 @@ Create a production build with:
 npm run build
 ```
 
-## Sections
+## Portfolio sections
 
-- Home: introduction, selected projects, about, and education journey
-- Work: filterable project index with individual project notes and source links
-- About: current tools and working approach
-- Notes: Markdown blog posts from `content/blog/`
-- Contact: Netlify form with a mailto fallback
+- Home with selected projects, about, and education journey
+- Work index with project filters and individual case studies
+- Skills grouped by languages, frameworks, backend and data, AI and automation, Web3, and tools
+- Notes powered by Markdown files in `content/blog/`
+- Contact form with a mailto fallback
 
-Project visuals marked **Visual study** are interface concepts created for the portfolio, not product screenshots. Project facts and repository links are based on the public GitHub profile. PeerVault is the only project with a live link listed here.
+## Featured projects
 
-## Contact form
+Project descriptions and source links are maintained in [`src/data/projects.js`](src/data/projects.js). The portfolio currently highlights Nova, Orbit Intelligence, Friday Core, Cue, Aegisra, and PeerVault. Project status and capabilities are described in their individual case studies; exploratory concepts are identified as such.
 
-The form uses Netlify Forms when deployed to Netlify. In a local or unsupported deployment, it opens an email draft to `henilthakkar31@gmail.com`.
+## Contact
+
+[henilthakkar31@gmail.com](mailto:henilthakkar31@gmail.com)
